@@ -1,0 +1,30 @@
+.dashboard {
+  min-height: 100vh;
+  transition: background-color 0.3s ease;
+}
+
+.dashboard.light {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.dashboard.dark {
+  background: linear-gradient(135deg, #0a0e27 0%, #1a2332 100%);
+}
+
+.dashboard-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+  padding-top: 100px; /* Space for fixed navbar */
+}
+
+/* Global light/dark mode styles */
+body.dark-mode {
+  background: #0a0e27;
+  color: #ffffff;
+}
+
+/* Smooth transitions for mode switching */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
